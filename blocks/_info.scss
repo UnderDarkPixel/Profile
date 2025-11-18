@@ -1,0 +1,18 @@
+.info {
+    width: 450px;
+    height: 500px;
+    background-color: #000;
+    border: 2px solid #00ff;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: start;
+    gap: 30px;
+    border-radius: 30px;
+    padding-left: 10px;
+}
+
+.info span {
+    color: red;
+}
