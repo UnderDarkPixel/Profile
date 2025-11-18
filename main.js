@@ -21,7 +21,11 @@ const Clear = document.querySelector(".clear")
 
 Sumbit.addEventListener("click", () => {
 
-    Sumbit.textContent = "✅"
+    Name.value = Name.value.charAt(0).toUpperCase() + Name.value.slice(1)
+    LastName.value = LastName.value.charAt(0).toUpperCase() + LastName.value.slice(1)
+    Email.value = Email.value.toLowerCase()
+
+    Sumbit.textContent = "Saved"
     Clear.textContent = "Clear"
 
     InfoName.textContent += Name.value
@@ -41,8 +45,8 @@ Sumbit.addEventListener("click", () => {
 
 Clear.addEventListener("click", () => {
 
-    Sumbit.textContent = "Sumbit"
-    Clear.textContent = "❌"
+    Sumbit.textContent = "Save"
+    Clear.textContent = "Cleaned"
 
     InfoName.textContent =  "Name:"
     InfoLastName.textContent =  "Lastname:"
